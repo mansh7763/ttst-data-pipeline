@@ -9,7 +9,7 @@
 | **HuggingFace dataset** | https://huggingface.co/datasets/abhiyanta/tts-indian-dataset        |
 | **PDF report**          | `report/TTS_Dataset_Report.pdf`                                     |
 | **Submission form**     | https://forms.gle/bGwhWXZ4eKNKTvMx9                                 |
-| **GitHub**              |                                                                     |
+| **GitHub**              | https://github.com/mansh7763/ttst-data-pipeline                     |
 
 ---
 
@@ -64,5 +64,5 @@ conversational · sarcastic · formal · narration · passionate · happy · sad
 ## Form checklist
 
 1. HuggingFace URL → `https://huggingface.co/datasets/abhiyanta/tts-indian-dataset`
-2. GitHub URL →
+2. GitHub URL → `https://github.com/mansh7763/ttst-data-pipeline`
 3. PDF → attach `report/TTS_Dataset_Report.pdf`
