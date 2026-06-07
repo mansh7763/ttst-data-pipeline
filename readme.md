@@ -1,7 +1,5 @@
 # TTS Training Dataset Pipeline
 
-### Sarvam AI Internship Assignment
-
 A pipeline to create a high-quality TTS training dataset of 60 minutes — 30 min Indian English + 30 min Hindi — sourced from YouTube, transcribed via Sarvam ASR, tagged with emotion/style labels, and published to HuggingFace.
 
 ---
@@ -122,9 +120,6 @@ python scripts/09_validate.py
 
 # Step 10: Push to HuggingFace (includes validation fields + split)
 python scripts/06_push_to_hf.py
-
-# Step 11: Generate PDF report
-python scripts/07_generate_report.py
 ```
 
 ---
@@ -162,30 +157,3 @@ python scripts/07_generate_report.py
 ## HuggingFace Dataset
 
 Dataset: [abhiyanta/tts-indian-dataset](https://huggingface.co/datasets/abhiyanta/tts-indian-dataset)
-
----
-
-## Submission Report (PDF)
-
-Generate after running the pipeline:
-
-```bash
-python scripts/07_generate_report.py
-```
-
-Output: `report/TTS_Dataset_Report.pdf` — covers pipeline design, quality iterations, what worked/didn't, and observations (required by the assignment).
-
----
-
-## Submission Checklist
-
-1. Public HuggingFace dataset URL
-2. Public GitHub repo with all scripts
-3. PDF report (`report/TTS_Dataset_Report.pdf`)
-4. Google Form: https://forms.gle/bGwhWXZ4eKNKTvMx9
-
-1. **Listen** to 10–15 random segments after transcription — ASR errors on names and English loanwords in Hindi are common.
-2. **Drop** segments with audience laughter dominating the clip, or overlapping speakers.
-3. Use `clip_start_seconds` / `clip_end_seconds` in `sources.json` to restrict long videos to the most speech-dense section.
-4. Aim for **~30 min per language** after dropping bad segments; download more source audio if you fall short.
-5. Run `09_validate.py` before uploading — it adds audio quality metrics, an emotion consistency audit, and secondary emotion tags for ambiguous segments.
