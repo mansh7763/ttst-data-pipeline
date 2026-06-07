@@ -1,0 +1,116 @@
+[
+  {
+    "id": "en_src_01",
+    "language": "en-IN",
+    "url": "https://www.youtube.com/watch?v=mebO1Fgoh6I",
+    "title": "The Anatomy of a Breakthrough | Geetika Saigal | TEDxNITKkr",
+    "genre": "tedx",
+    "speaker_gender": "female",
+    "expected_emotions": ["sad", "passionate", "conversational", "dramatic"],
+    "notes": "Personal riches-to-rags-to-riches TEDx talk. Single speaker, lapel mic, no background music.",
+    "target_duration_minutes": 8
+  },
+  {
+    "id": "en_src_02",
+    "language": "en-IN",
+    "url": "https://www.youtube.com/watch?v=bMGoMu-CxMY",
+    "title": "How NOT To Order At An Indian Restaurant | Trevor Noah",
+    "genre": "comedy",
+    "speaker_gender": "male",
+    "expected_emotions": ["happy", "sarcastic", "conversational", "dramatic"],
+    "notes": "Full ~15 min clip from 'I Wish You Would' (Netflix). Indian-restaurant bit with accents — strong sarcastic/conversational range.",
+    "target_duration_minutes": 15
+  },
+  {
+    "id": "en_src_03",
+    "language": "en-IN",
+    "url": "https://www.youtube.com/watch?v=fiBEA-teqVc",
+    "clip_start_seconds": 0,
+    "clip_end_seconds": 660,
+    "title": "The Power of YOUR Smile | Sushmita Walve | TEDxSGGSCC",
+    "genre": "podcast",
+    "speaker_gender": "female",
+    "expected_emotions": ["conversational", "passionate", "happy", "sad"],
+    "notes": "Solo TEDx monologue blending personal mental-health journey with research.",
+    "target_duration_minutes": 10
+  },
+  {
+    "id": "en_src_04",
+    "language": "en-IN",
+    "url": "https://www.youtube.com/watch?v=kcW4ABcY3zI",
+    "clip_start_seconds": 0,
+    "clip_end_seconds": 420,
+    "title": "A Well Educated Mind vs a Well Formed Mind | Shashi Tharoor | TEDxGateway",
+    "genre": "tedx",
+    "speaker_gender": "male",
+    "expected_emotions": ["formal", "passionate", "conversational", "dramatic"],
+    "notes": "First 7 minutes of Tharoor's iconic TEDx talk on Indian education. Solo speaker, crisp Indian English, no background music.",
+    "target_duration_minutes": 7,
+    "alternatives": [
+      {
+        "url": "https://www.youtube.com/watch?v=H4OM12g-7VQ",
+        "title": "If Dreams Could Save the World | Avinash Jhangiani | TEDxMahindraUniversity",
+        "genre": "tedx",
+        "notes": "Inspirational solo TEDx (~17 min). More conversational/passionate, less formal than Tharoor."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NRZFOQTPFDo",
+        "title": "Growing up with Trees | Ruskin Bond narration",
+        "genre": "audiobook",
+        "notes": "Soft Indian-English story narration. Adds narration style (your Hindi set already has Premchand)."
+      }
+    ]
+  },
+  {
+    "id": "hi_src_01",
+    "language": "hi-IN",
+    "url": "https://www.youtube.com/watch?v=2PnbFqm1vUY",
+    "clip_start_seconds": 0,
+    "clip_end_seconds": 660,
+    "title": "Naya Bharat | Kunal Kamra | Hindi Comedy Special",
+    "genre": "comedy",
+    "speaker_gender": "male",
+    "expected_emotions": ["happy", "sarcastic", "passionate", "dramatic"],
+    "notes": "First 11 minutes of the Hindi stand-up special.",
+    "target_duration_minutes": 10
+  },
+  {
+    "id": "hi_src_02",
+    "language": "hi-IN",
+    "url": "https://www.youtube.com/watch?v=KBkmHRpC-bw",
+    "clip_start_seconds": 0,
+    "clip_end_seconds": 660,
+    "title": "Courage For Students | Sandeep Maheshwari | Hindi",
+    "genre": "podcast",
+    "speaker_gender": "male",
+    "expected_emotions": ["passionate", "conversational", "formal", "neutral"],
+    "notes": "First 11 minutes of the motivational seminar.",
+    "target_duration_minutes": 10
+  },
+  {
+    "id": "hi_src_03",
+    "language": "hi-IN",
+    "url": "https://www.youtube.com/watch?v=dL-5UY7po9U",
+    "clip_start_seconds": 0,
+    "clip_end_seconds": 540,
+    "title": "Poosh ki Raat | Munshi Premchand | Hindi Story Narration",
+    "genre": "audiobook",
+    "speaker_gender": "unknown",
+    "expected_emotions": ["narration", "dramatic", "sad", "neutral"],
+    "notes": "First 9 minutes of Premchand story narration.",
+    "target_duration_minutes": 8
+  },
+  {
+    "id": "hi_src_04",
+    "language": "hi-IN",
+    "url": "https://www.youtube.com/watch?v=rRyb3Cm0eT0",
+    "clip_start_seconds": 0,
+    "clip_end_seconds": 360,
+    "title": "Ravish Kumar Editorial | Hindi News Monologue",
+    "genre": "news",
+    "speaker_gender": "male",
+    "expected_emotions": ["neutral", "formal", "passionate"],
+    "notes": "First 6 minutes of solo Hindi news editorial.",
+    "target_duration_minutes": 5
+  }
+]

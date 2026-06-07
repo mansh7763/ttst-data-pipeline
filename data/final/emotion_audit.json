@@ -1,0 +1,137 @@
+{
+  "sample_size": 16,
+  "valid_responses": 16,
+  "agreement_rate": 0.5,
+  "by_tag": {
+    "conversational": {
+      "agree": 2,
+      "total": 2
+    },
+    "sarcastic": {
+      "agree": 1,
+      "total": 8
+    },
+    "passionate": {
+      "agree": 0,
+      "total": 1
+    },
+    "narration": {
+      "agree": 5,
+      "total": 5
+    }
+  },
+  "samples": [
+    {
+      "segment_id": "en03_021",
+      "language": "en-IN",
+      "original_tag": "conversational",
+      "audit_tag": "conversational",
+      "agreed": true
+    },
+    {
+      "segment_id": "en03_017",
+      "language": "en-IN",
+      "original_tag": "conversational",
+      "audit_tag": "conversational",
+      "agreed": true
+    },
+    {
+      "segment_id": "en02_030",
+      "language": "en-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "conversational",
+      "agreed": false
+    },
+    {
+      "segment_id": "en02_026",
+      "language": "en-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "conversational",
+      "agreed": false
+    },
+    {
+      "segment_id": "en02_039",
+      "language": "en-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "conversational",
+      "agreed": false
+    },
+    {
+      "segment_id": "en02_041",
+      "language": "en-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "conversational",
+      "agreed": false
+    },
+    {
+      "segment_id": "en02_020",
+      "language": "en-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "conversational",
+      "agreed": false
+    },
+    {
+      "segment_id": "en02_008",
+      "language": "en-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "neutral",
+      "agreed": false
+    },
+    {
+      "segment_id": "hi02_010",
+      "language": "hi-IN",
+      "original_tag": "passionate",
+      "audit_tag": "dramatic",
+      "agreed": false
+    },
+    {
+      "segment_id": "hi03_001",
+      "language": "hi-IN",
+      "original_tag": "narration",
+      "audit_tag": "narration",
+      "agreed": true
+    },
+    {
+      "segment_id": "hi03_019",
+      "language": "hi-IN",
+      "original_tag": "narration",
+      "audit_tag": "narration",
+      "agreed": true
+    },
+    {
+      "segment_id": "hi03_020",
+      "language": "hi-IN",
+      "original_tag": "narration",
+      "audit_tag": "narration",
+      "agreed": true
+    },
+    {
+      "segment_id": "hi01_011",
+      "language": "hi-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "conversational",
+      "agreed": false
+    },
+    {
+      "segment_id": "hi03_014",
+      "language": "hi-IN",
+      "original_tag": "narration",
+      "audit_tag": "narration",
+      "agreed": true
+    },
+    {
+      "segment_id": "hi01_027",
+      "language": "hi-IN",
+      "original_tag": "sarcastic",
+      "audit_tag": "sarcastic",
+      "agreed": true
+    },
+    {
+      "segment_id": "hi03_005",
+      "language": "hi-IN",
+      "original_tag": "narration",
+      "audit_tag": "narration",
+      "agreed": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "total_segments": 151,
+  "split": {
+    "train": 121,
+    "validation": 30
+  },
+  "audio_quality": {
+    "mean_snr_db": 13.6,
+    "score_distribution": {
+      "2": 69,
+      "3": 58,
+      "4": 18,
+      "1": 6
+    },
+    "missing_audio": 0
+  },
+  "emotion_audit": {
+    "agreement_rate": 0.5,
+    "sample_size": 16
+  },
+  "secondary_emotion": {
+    "medium_confidence_segments": 28,
+    "with_secondary_tag": 27
+  }
+}

@@ -1,0 +1,16 @@
+.env
+.cursor/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+data/raw_audio/*.wav
+data/segments/**/*.wav
+logs/*.log
+.DS_Store
+*_out.txt
+tag_*.txt
+_err.txt
+_wait.bat
+data/final/hf_preview.json

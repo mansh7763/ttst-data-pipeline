@@ -1,0 +1,21 @@
+{
+  "quality_score": 100,
+  "total_min": 60.3,
+  "en_min": 30.1,
+  "hi_min": 30.2,
+  "segments": 151,
+  "emotion_tags": 8,
+  "neutral_pct": 0.0,
+  "review_left": 0,
+  "avg_transcript_chars": 308.0,
+  "breakdown": {
+    "duration_60min": 15,
+    "lang_balance": 15,
+    "no_review_flags": 10,
+    "emotion_diversity": 15,
+    "neutral_ratio": 15,
+    "transcript_richness": 10,
+    "quality_scores_set": 10,
+    "junk_dropped": 10
+  }
+}
